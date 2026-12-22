@@ -917,7 +917,7 @@
             "headline": "Notebook gamer entra em janela de decisão com ticket elevado e margem real.",
             "summary": "Ticket alto com espaço para copy técnica, prova de urgência e comparativo direto.",
             "referenceValue": 5899,
-            "currentValue": 3799,
+            "currentValue": 4212.04,
             "tags": [
                   "notebook",
                   "rtx4050",
@@ -951,7 +951,7 @@
             "headline": "XPLG11 reage bem quando o dividend yield acelera acima da normalidade recente.",
             "summary": "Bom ativo para atrair cliques de perfil conservador com foco em logística.",
             "referenceValue": 8.6,
-            "currentValue": 12.1,
+            "currentValue": 11.88,
             "tags": [
                   "xplg11",
                   "logistica",
